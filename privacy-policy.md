@@ -15,7 +15,7 @@ Vinyl ("the app", "we") shows what is playing in Apple Music as a spinning recor
 ## 2. Data that stays on your device
 | Data | Why | Where |
 |---|---|---|
-| What you played, when, for how long, small cover thumbnails (up to 2,000 plays) | Your crate, streak and weekly recap | App storage on this iPhone (shared with the Vinyl widget). Never uploaded. |
+| What you played, when, for how long, small cover thumbnails (up to 2,000 plays) | Your crate, streak, weekly recap and Year in Vinyl (calculated on your phone) | App storage on this iPhone (shared with the Vinyl widget). Never uploaded. Free accounts see the last 7 days of history; older plays stay on your phone and Vinyl Club shows them all. |
 | Favorite songs you tap the heart on: title, artist, Apple Music song ID, small cover | Your Favorites shelf and replaying them | App storage on this iPhone. Never uploaded. |
 | Chosen record style, icon, engraving text, settings | Personalisation | On this iPhone |
 | Names and covers of your albums and playlists (only if you allow music access) | To let you pick one to play | Read from your Music library when you open the picker. Never uploaded. |
@@ -81,7 +81,7 @@ If we change this policy materially we will update the date above and tell you i
 # Terms of Use (summary)
 
 1. Vinyl is licensed to you under Apple's standard **Licensed Application End User License Agreement** (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
-2. **Vinyl Club** is a one-time in-app purchase (non-consumable) charged to your Apple ID. It unlocks all record styles and full crate history on your Apple ID, and can be restored with "Restore" on the same Apple ID. Refunds are handled by Apple. Deleting your Vinyl account does not affect your purchase.
+2. **Vinyl Club** is a one-time in-app purchase (non-consumable) charged to your Apple ID. It unlocks all record styles, your full crate history, Year in Vinyl and spinning-record videos on your Apple ID, and can be restored with "Restore" on the same Apple ID. Refunds are handled by Apple. Deleting your Vinyl account does not affect your purchase.
 3. **Reviews:** you own what you write and give us a licence to show it in the app. Follow the community guidelines: no bullying, hate, sexual content, spam, illegal content or personal information. We may remove content and ban accounts.
 4. The app only displays and controls what Apple Music plays; it does not provide music.
 5. Provided "as is". To the extent the law allows we are not liable for indirect loss.
