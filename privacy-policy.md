@@ -1,6 +1,6 @@
 # Vinyl — Privacy Policy
 
-_Last updated: 4 December 2026_
+_Last updated: 5 December 2026_
 
 Vinyl ("the app", "we") shows what is playing in Apple Music as a spinning record. This policy explains what data the app uses, where it goes, and how you stay in control. It is written to meet Apple's App Store rules (Guideline 5.1.1), the EU GDPR and Thailand's PDPA.
 
@@ -8,7 +8,7 @@ Vinyl ("the app", "we") shows what is playing in Apple Music as a spinning recor
 
 ## 1. The short version
 - We do **not** use ads, analytics SDKs or tracking, and we do **not** sell data.
-- Your listening history, streaks and styles stay **on your phone**.
+- Your listening history, streaks, favorite songs and styles stay **on your phone**.
 - If you sign in, we store a private account ID, a display name and the reviews you post. Reviews are public.
 - You can delete reviews, clear your history and delete your whole account **inside the app**.
 
@@ -16,17 +16,19 @@ Vinyl ("the app", "we") shows what is playing in Apple Music as a spinning recor
 | Data | Why | Where |
 |---|---|---|
 | What you played, when, for how long, small cover thumbnails (up to 2,000 plays) | Your crate, streak and weekly recap | App storage on this iPhone (shared with the Vinyl widget). Never uploaded. |
+| Favorite songs you tap the heart on: title, artist, Apple Music song ID, small cover | Your Favorites shelf and replaying them | App storage on this iPhone. Never uploaded. |
 | Chosen record style, icon, engraving text, settings | Personalisation | On this iPhone |
+| Names and covers of your albums and playlists (only if you allow music access) | To let you pick one to play | Read from your Music library when you open the picker. Never uploaded. |
 | Current song title, artist and cover | To draw the record and widget | Read from Apple Music while the app runs |
 
-Clear it any time: **More › Account › Privacy, terms & your data › Clear listening history.** Deleting the app also removes it.
+Clear listening history any time: **More › Account › Privacy, terms & your data › Clear listening history.** Remove a favorite by pressing and holding it in the crate, then Remove. Deleting the app removes everything stored on the device.
 
 ## 3. Data we store if you create an account
 | Data | Why | Visible to others? |
 |---|---|---|
-| Account ID (from Sign in with Apple; or a temporary guest ID in test builds) | To let you post, delete and block | No. The app never receives other people's account IDs |
+| Account ID (from Sign in with Apple; or a temporary guest ID in test builds) | To let you post, delete and block | No |
 | Display name you choose (Apple may supply your name once) | Shown on your reviews | Yes |
-| Reviews: text, optional star rating, song title/artist, time | The song community | Yes, public |
+| Reviews and replies (one level): text, star rating on older reviews, song title/artist, time | The song community | Yes, public |
 | Reports you send about other reviews | Moderation | No (only the app owner) |
 | People you block | To hide their reviews from you | No |
 
@@ -36,7 +38,7 @@ We do **not** receive your Apple ID email unless you share it. We never see your
 | Provider | What they get | Purpose |
 |---|---|---|
 | **Supabase** (database & sign-in hosting, region ap-northeast-1 Tokyo) | Account ID, display name, reviews, reports, blocks | Runs the community. Acts as our processor under its data-processing terms. |
-| **Apple** — Sign in with Apple, Apple Music/MusicKit, App Store | Per Apple's own policy | Sign-in, now-playing, purchases |
+| **Apple** — Sign in with Apple, Apple Music/MusicKit, App Store | Per Apple's own policy | Sign-in, now-playing, subscriptions |
 | **Apple iTunes Search** (itunes.apple.com) | Song title, artist and your country code, plus your IP address (as for any web request) | Finds cover art when Apple Music doesn't provide it |
 | **Instagram / TikTok / other apps you choose** | Only the card or video **you** share | When you tap share |
 
@@ -50,13 +52,13 @@ Each provider must give your data protection equal to this policy. We do not sha
 
 ## 6. How long we keep data
 - Reviews, blocks, account ID: until you delete them or your account.
-- Reports: until resolved by the owner, then up to 12 months.
+- Reports: kept until resolved by the owner, and deleted together with the review.
 - Server backups and logs from our provider: up to about 30 days after deletion.
 - On-device history: until you clear it or delete the app.
 
 ## 7. Your rights and how to use them
 You may access, correct, delete, restrict, object, port your data, and withdraw consent; EU/UK users may complain to their data-protection authority, and Thai users to the Personal Data Protection Committee.
-- **Delete a review:** its "•••" menu.
+- **Delete a review or reply:** its "•••" menu (deleting a review also deletes the replies under it).
 - **Delete your account and all your data:** More › Account › Delete account. This removes your account, reviews, reports and blocks immediately.
 - **Anything else:** email vinylapp.support@gmail.com. We reply within 30 days.
 
