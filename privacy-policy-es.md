@@ -15,7 +15,7 @@ Vinyl («la app», «nosotros») muestra lo que suena en Apple Music como un dis
 ## 2. Datos que se quedan en tu dispositivo
 | Datos | Para qué | Dónde |
 |---|---|---|
-| Qué reprodujiste, cuándo, durante cuánto tiempo y miniaturas de portadas (hasta 2.000 reproducciones) | Tu caja de discos, racha y resumen semanal | Almacenamiento de la app en este iPhone (compartido con el widget de Vinyl). Nunca se sube. |
+| Qué reprodujiste, cuándo, durante cuánto tiempo y miniaturas de portadas (hasta 2.000 reproducciones) | Tu caja de discos, racha, resumen semanal y Year in Vinyl (calculado en tu teléfono) | Almacenamiento de la app en este iPhone (compartido con el widget de Vinyl). Nunca se sube. Las cuentas gratuitas ven los últimos 7 días de historial; lo anterior sigue en tu teléfono y Vinyl Club lo muestra todo. |
 | Canciones favoritas a las que pulsas el corazón: título, artista, ID de la canción en Apple Music, portada pequeña | Tu estante de Favoritas y volver a reproducirlas | Almacenamiento de la app en este iPhone. Nunca se sube. |
 | Estilo de disco, icono, texto grabado y ajustes | Personalización | En este iPhone |
 | Nombres y portadas de tus álbumes y listas (solo si permites el acceso a la música) | Para que elijas qué reproducir | Se leen de tu biblioteca de Música al abrir el selector. Nunca se suben. |
@@ -81,7 +81,7 @@ Si cambiamos esta política de forma importante, actualizaremos la fecha de arri
 # Términos de uso (resumen)
 
 1. Vinyl se te licencia bajo el **Contrato de licencia de usuario final de aplicaciones con licencia** estándar de Apple (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
-2. **Vinyl Club** es una compra única dentro de la app (no consumible) que se cobra a tu Apple ID. Desbloquea todos los estilos de disco y el historial completo de la caja de discos en tu Apple ID, y puede restaurarse con «Restaurar» en el mismo Apple ID. Los reembolsos los gestiona Apple. Eliminar tu cuenta de Vinyl no afecta a tu compra.
+2. **Vinyl Club** es una compra única dentro de la app (no consumible) que se cobra a tu Apple ID. Desbloquea todos los estilos de disco, el historial completo de la caja de discos, Year in Vinyl y los vídeos de disco girando en tu Apple ID, y puede restaurarse con «Restaurar» en el mismo Apple ID. Los reembolsos los gestiona Apple. Eliminar tu cuenta de Vinyl no afecta a tu compra.
 3. **Reseñas:** eres propietario de lo que escribes y nos concedes una licencia para mostrarlo en la app. Sigue las normas de la comunidad: nada de acoso, odio, contenido sexual, spam, contenido ilegal ni información personal. Podemos eliminar contenido y expulsar cuentas.
 4. La app solo muestra y controla lo que reproduce Apple Music; no ofrece música.
 5. Se ofrece «tal cual». En la medida que permita la ley, no respondemos de pérdidas indirectas.
