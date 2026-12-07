@@ -1,10 +1,10 @@
-# Vinyl — Privacy Policy
+# Halfspeed — Privacy Policy
 
 _Last updated: 5 December 2026_
 
-Vinyl ("the app", "we") shows what is playing in Apple Music as a spinning record. This policy explains what data the app uses, where it goes, and how you stay in control. It is written to meet Apple's App Store rules (Guideline 5.1.1), the EU GDPR and Thailand's PDPA.
+Halfspeed ("the app", "we") shows what is playing in Apple Music as a spinning record. This policy explains what data the app uses, where it goes, and how you stay in control. It is written to meet Apple's App Store rules (Guideline 5.1.1), the EU GDPR and Thailand's PDPA.
 
-**Who is responsible:** Watchradul Ravissichot (individual developer), Thailand. Contact: vinylapp.support@gmail.com.
+**Who is responsible:** Watchradul Ravissichot (individual developer), Thailand. Contact: halfspeedapp.support@gmail.com.
 
 ## 1. The short version
 - We do **not** use ads, analytics SDKs or tracking, and we do **not** sell data.
@@ -15,7 +15,7 @@ Vinyl ("the app", "we") shows what is playing in Apple Music as a spinning recor
 ## 2. Data that stays on your device
 | Data | Why | Where |
 |---|---|---|
-| What you played, when, for how long, small cover thumbnails (up to 2,000 plays) | Your crate, streak, weekly recap and Year in Vinyl (calculated on your phone) | App storage on this iPhone (shared with the Vinyl widget). Never uploaded. Free accounts see the last 7 days of history; older plays stay on your phone and Vinyl Club shows them all. |
+| What you played, when, for how long, small cover thumbnails (up to 2,000 plays) | Your crate, streak, weekly recap and Year in Vinyl (calculated on your phone) | App storage on this iPhone (shared with the Halfspeed widget). Never uploaded. Free accounts see the last 7 days of history; older plays stay on your phone and Halfspeed Club shows them all. |
 | Favorite songs you tap the heart on: title, artist, Apple Music song ID, small cover | Your Favorites shelf and replaying them | App storage on this iPhone. Never uploaded. |
 | Chosen record style, icon, engraving text, settings | Personalisation | On this iPhone |
 | Names and covers of your albums and playlists (only if you allow music access) | To let you pick one to play | Read from your Music library when you open the picker. Never uploaded. |
@@ -60,7 +60,7 @@ Each provider must give your data protection equal to this policy. We do not sha
 You may access, correct, delete, restrict, object, port your data, and withdraw consent; EU/UK users may complain to their data-protection authority, and Thai users to the Personal Data Protection Committee.
 - **Delete a review or reply:** its "•••" menu (deleting a review also deletes the replies under it).
 - **Delete your account and all your data:** More › Account › Delete account. This removes your account, reviews, reports and blocks immediately.
-- **Anything else:** email vinylapp.support@gmail.com. We reply within 30 days.
+- **Anything else:** email halfspeedapp.support@gmail.com. We reply within 30 days.
 
 Guest and test accounts can be deleted the same way.
 
@@ -68,7 +68,7 @@ Guest and test accounts can be deleted the same way.
 Reviews are filtered for banned words and limited to a few per minute. Anyone can report or block. The owner reviews reports, normally within 24 hours, removes content that breaks the community guidelines and may ban repeat offenders. Reported content may be kept as evidence while it is reviewed.
 
 ## 9. Children
-Vinyl is not directed at children under 13 (or 16 where local law requires). Please don't create an account if you are younger. If you believe a child has, contact us and we will delete it.
+Halfspeed is not directed at children under 13 (or 16 where local law requires). Please don't create an account if you are younger. If you believe a child has, contact us and we will delete it.
 
 ## 10. Security and transfers
 Data is sent over HTTPS and protected by row-level access rules in the database. No system is perfectly secure. Supabase servers are in Japan, so your data may be transferred outside your country; we rely on the provider's standard contractual protections.
@@ -80,9 +80,9 @@ If we change this policy materially we will update the date above and tell you i
 
 # Terms of Use (summary)
 
-1. Vinyl is licensed to you under Apple's standard **Licensed Application End User License Agreement** (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
-2. **Vinyl Club** is a one-time in-app purchase (non-consumable) charged to your Apple ID. It unlocks all record styles, your full crate history, Year in Vinyl and spinning-record videos on your Apple ID, and can be restored with "Restore" on the same Apple ID. Refunds are handled by Apple. Deleting your Vinyl account does not affect your purchase.
+1. Halfspeed is licensed to you under Apple's standard **Licensed Application End User License Agreement** (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
+2. **Halfspeed Club** is a one-time in-app purchase (non-consumable) charged to your Apple ID. It unlocks all record styles, your full crate history, Year in Vinyl and spinning-record videos on your Apple ID, and can be restored with "Restore" on the same Apple ID. Refunds are handled by Apple. Deleting your Halfspeed account does not affect your purchase.
 3. **Reviews:** you own what you write and give us a licence to show it in the app. Follow the community guidelines: no bullying, hate, sexual content, spam, illegal content or personal information. We may remove content and ban accounts.
 4. The app only displays and controls what Apple Music plays; it does not provide music.
 5. Provided "as is". To the extent the law allows we are not liable for indirect loss.
-6. Governing law: Thailand. Contact: vinylapp.support@gmail.com.
+6. Governing law: Thailand. Contact: halfspeedapp.support@gmail.com.
