@@ -1,10 +1,10 @@
-# Vinyl — Política de privacidad
+# Halfspeed — Política de privacidad
 
 _Última actualización: 5 de diciembre de 2026_
 
-Vinyl («la app», «nosotros») muestra lo que suena en Apple Music como un disco que gira. Esta política explica qué datos usa la app, adónde van y cómo mantienes el control. Está escrita para cumplir las normas de la App Store (Directriz 5.1.1), el RGPD de la UE y la PDPA de Tailandia.
+Halfspeed («la app», «nosotros») muestra lo que suena en Apple Music como un disco que gira. Esta política explica qué datos usa la app, adónde van y cómo mantienes el control. Está escrita para cumplir las normas de la App Store (Directriz 5.1.1), el RGPD de la UE y la PDPA de Tailandia.
 
-**Responsable:** Watchradul Ravissichot (desarrollador individual), Tailandia. Contacto: vinylapp.support@gmail.com.
+**Responsable:** Watchradul Ravissichot (desarrollador individual), Tailandia. Contacto: halfspeedapp.support@gmail.com.
 
 ## 1. Resumen
 - **No** usamos anuncios, SDK de analítica ni seguimiento, y **no** vendemos datos.
@@ -15,7 +15,7 @@ Vinyl («la app», «nosotros») muestra lo que suena en Apple Music como un dis
 ## 2. Datos que se quedan en tu dispositivo
 | Datos | Para qué | Dónde |
 |---|---|---|
-| Qué reprodujiste, cuándo, durante cuánto tiempo y miniaturas de portadas (hasta 2.000 reproducciones) | Tu caja de discos, racha, resumen semanal y Year in Vinyl (calculado en tu teléfono) | Almacenamiento de la app en este iPhone (compartido con el widget de Vinyl). Nunca se sube. Las cuentas gratuitas ven los últimos 7 días de historial; lo anterior sigue en tu teléfono y Vinyl Club lo muestra todo. |
+| Qué reprodujiste, cuándo, durante cuánto tiempo y miniaturas de portadas (hasta 2.000 reproducciones) | Tu caja de discos, racha, resumen semanal y Year in Vinyl (calculado en tu teléfono) | Almacenamiento de la app en este iPhone (compartido con el widget de Halfspeed). Nunca se sube. Las cuentas gratuitas ven los últimos 7 días de historial; lo anterior sigue en tu teléfono y Halfspeed Club lo muestra todo. |
 | Canciones favoritas a las que pulsas el corazón: título, artista, ID de la canción en Apple Music, portada pequeña | Tu estante de Favoritas y volver a reproducirlas | Almacenamiento de la app en este iPhone. Nunca se sube. |
 | Estilo de disco, icono, texto grabado y ajustes | Personalización | En este iPhone |
 | Nombres y portadas de tus álbumes y listas (solo si permites el acceso a la música) | Para que elijas qué reproducir | Se leen de tu biblioteca de Música al abrir el selector. Nunca se suben. |
@@ -60,7 +60,7 @@ Cada proveedor debe ofrecer a tus datos una protección equivalente a esta polí
 Puedes acceder, rectificar, eliminar, limitar, oponerte, portar tus datos y retirar tu consentimiento; los usuarios de la UE/Reino Unido pueden reclamar ante su autoridad de protección de datos y los de Tailandia ante el Comité de Protección de Datos Personales.
 - **Eliminar una reseña o respuesta:** su menú «•••» (al eliminar una reseña también se eliminan las respuestas que tiene debajo).
 - **Eliminar tu cuenta y todos tus datos:** Más › Cuenta › Eliminar cuenta. Se eliminan al instante tu cuenta, reseñas, denuncias y bloqueos.
-- **Cualquier otra cosa:** escribe a vinylapp.support@gmail.com. Respondemos en 30 días.
+- **Cualquier otra cosa:** escribe a halfspeedapp.support@gmail.com. Respondemos en 30 días.
 
 Las cuentas de invitado y de prueba se eliminan del mismo modo.
 
@@ -68,7 +68,7 @@ Las cuentas de invitado y de prueba se eliminan del mismo modo.
 Las reseñas se filtran por palabras prohibidas y se limitan a unas pocas por minuto. Cualquiera puede denunciar o bloquear. El propietario revisa las denuncias, normalmente en 24 horas, elimina el contenido que incumple las normas de la comunidad y puede expulsar a quienes reinciden. El contenido denunciado puede conservarse como prueba mientras se revisa.
 
 ## 9. Menores
-Vinyl no está dirigida a menores de 13 años (o de 16 donde lo exija la ley local). Si eres más joven, no crees una cuenta. Si crees que un menor ha creado una, contáctanos y la eliminaremos.
+Halfspeed no está dirigida a menores de 13 años (o de 16 donde lo exija la ley local). Si eres más joven, no crees una cuenta. Si crees que un menor ha creado una, contáctanos y la eliminaremos.
 
 ## 10. Seguridad y transferencias
 Los datos se envían por HTTPS y están protegidos por reglas de acceso a nivel de fila en la base de datos. Ningún sistema es perfectamente seguro. Los servidores de Supabase están en Japón, por lo que tus datos pueden transferirse fuera de tu país; nos apoyamos en las protecciones contractuales estándar del proveedor.
@@ -80,9 +80,9 @@ Si cambiamos esta política de forma importante, actualizaremos la fecha de arri
 
 # Términos de uso (resumen)
 
-1. Vinyl se te licencia bajo el **Contrato de licencia de usuario final de aplicaciones con licencia** estándar de Apple (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
-2. **Vinyl Club** es una compra única dentro de la app (no consumible) que se cobra a tu Apple ID. Desbloquea todos los estilos de disco, el historial completo de la caja de discos, Year in Vinyl y los vídeos de disco girando en tu Apple ID, y puede restaurarse con «Restaurar» en el mismo Apple ID. Los reembolsos los gestiona Apple. Eliminar tu cuenta de Vinyl no afecta a tu compra.
+1. Halfspeed se te licencia bajo el **Contrato de licencia de usuario final de aplicaciones con licencia** estándar de Apple (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
+2. **Halfspeed Club** es una compra única dentro de la app (no consumible) que se cobra a tu Apple ID. Desbloquea todos los estilos de disco, el historial completo de la caja de discos, Year in Vinyl y los vídeos de disco girando en tu Apple ID, y puede restaurarse con «Restaurar» en el mismo Apple ID. Los reembolsos los gestiona Apple. Eliminar tu cuenta de Halfspeed no afecta a tu compra.
 3. **Reseñas:** eres propietario de lo que escribes y nos concedes una licencia para mostrarlo en la app. Sigue las normas de la comunidad: nada de acoso, odio, contenido sexual, spam, contenido ilegal ni información personal. Podemos eliminar contenido y expulsar cuentas.
 4. La app solo muestra y controla lo que reproduce Apple Music; no ofrece música.
 5. Se ofrece «tal cual». En la medida que permita la ley, no respondemos de pérdidas indirectas.
-6. Ley aplicable: Tailandia. Contacto: vinylapp.support@gmail.com.
+6. Ley aplicable: Tailandia. Contacto: halfspeedapp.support@gmail.com.
